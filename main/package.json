@@ -1,0 +1,36 @@
+{
+  "name": "main-pack",
+  "displayName": "main",
+  "version": "1.0.0",
+  "publisher": "rust-fan1998",
+  "description": "nested extension pack",
+  "categories": [
+    "Extension Packs"
+  ],
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#212121",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "extensionPack": [
+    "rust-fan1998.vscode-pack",
+    "rust-fan1998.nodejs-pack",
+    "rust-fan1998.svelte-pack",
+    "rust-fan1998.python-pack",
+    "rust-fan1998.rust-pack"
+  ],
+  "license": "LICENSE",
+  "markdown": "github",
+  "bugs": {
+    "url": "https://github.com/rust-fan1998/rust-pack/issues",
+    "email": "rust-fan1998@outlook.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rust-fan1998/rust-pack"
+  },
+  "homepage": "https://github.com/rust-fan1998/rust-pack/tree/main/main"
+}
